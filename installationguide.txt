@@ -1,0 +1,5 @@
+# taskfile installation
+sh -c "$(curl --location https://taskfile.dev/install.sh)" -- -d
+export PATH=$PWD/bin:$PATH
+task --version
+
